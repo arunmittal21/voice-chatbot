@@ -9,3 +9,5 @@ __util.py
 __merged_output.py
 .env
 .vscode/
+**/.DS_Store
+
