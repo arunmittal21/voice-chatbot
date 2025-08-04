@@ -6,4 +6,6 @@ __pycache__/
 .Python
 env/
 __util.py
-__merged_output.py.env
+__merged_output.py
+.env
+.vscode/
